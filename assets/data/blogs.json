@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "How to Start a Career in Full Stack Web Development in 2026",
+    "date": "Jan 5, 2026",
+    "author": "Iword Technology",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "excerpt": "Full stack development is one of the most in-demand IT careers. Learn roadmap, skills, salary and job opportunities.",
+    "content": "<p>Full stack web development has become one of the most powerful and future-proof careers in the IT industry. In 2026, companies are actively hiring developers who can handle both frontend and backend technologies...</p><p>To start a career in full stack development, you must master HTML, CSS, JavaScript, React, Node.js, and databases like MongoDB or PostgreSQL. The journey begins with frontend fundamentals, followed by backend APIs and deployment...</p><p>Many students fail because they focus only on theory. Practical projects, internships, and real-world exposure make a massive difference. At Iword Technology, we focus on industry-driven training with live projects...</p><p>Salary expectations for freshers range between ₹4–8 LPA, while experienced developers earn ₹12+ LPA. With continuous learning and certifications, your growth becomes exponential...</p><p>Conclusion: Full stack development is not just a skill but a mindset. If you are consistent, curious, and practical, 2026 is the perfect year to enter this domain.</p>"
+  },
+
+  {
+    "id": 2,
+    "title": "Top Programming Languages to Learn for High Paying Jobs",
+    "date": "Jan 12, 2026",
+    "author": "Iword Technology",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "excerpt": "Discover the most in-demand programming languages that offer high salaries globally.",
+    "content": "<p>Choosing the right programming language can significantly impact your career growth...</p><p>Languages like JavaScript, Python, Java, and Go dominate the job market...</p><p>Python is widely used in AI, ML, and Data Science, while JavaScript powers the web...</p><p>Learning one language deeply is better than learning five superficially...</p><p>Conclusion: Focus on fundamentals and problem-solving rather than just syntax.</p>"
+  },
+
+  {
+    "id": 3,
+    "title": "How Placement Assistance Programs Actually Work",
+    "date": "Jan 15, 2026",
+    "author": "Iword Technology",
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    "excerpt": "Understand how placement training, mock interviews and referrals help you get hired.",
+    "content": "<p>Placement assistance is often misunderstood. It is not a guarantee but a guided process...</p><p>It includes resume building, mock interviews, aptitude training, and referrals...</p><p>Students who actively participate benefit the most...</p><p>Iword Technology maintains strong hiring partner connections...</p><p>Conclusion: Placement assistance multiplies your chances if you put in the effort.</p>"
+  },
+
+  {
+    "id": 4,
+    "title": "AI vs Web Development: Which Career Should You Choose?",
+    "date": "Jan 18, 2026",
+    "author": "Iword Technology",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+    "excerpt": "Confused between AI and Web Development? This guide will help you decide.",
+    "content": "<p>Artificial Intelligence and Web Development are both booming career paths...</p><p>AI requires strong math, Python, and data understanding...</p><p>Web development focuses on building user-facing applications...</p><p>Choose based on interest, not hype...</p><p>Conclusion: Both careers are rewarding when chosen wisely.</p>"
+  }
+]

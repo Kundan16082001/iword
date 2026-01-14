@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Professional Training Programs | Iword Technology</title>
+
+  <!-- SEO META -->
+  <meta name="description" content="Industry-ready training programs by Iword Technology with expert mentors, live projects, certification, and placement support.">
+  <meta name="keywords" content="IT Training, Software Training, Internship Training, Full Stack Training, MBA Training">
+  <meta name="author" content="Iword Technology">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<style>
+.hero-carousel {
+  height: 80vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.carousel-slide.active {
+  opacity: 1;
+}
+
+.carousel-content {
+  height: 100%;
+  background: rgba(49, 49, 49, 0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+.carousel-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.carousel-content p {
+  font-size: 1.2rem;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-weight: 600;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.05);
+}
+.stat-item i {
+    color: var(--primary);
+    margin-bottom: 10px;
+    }
+</style>
+
+<body>
+<!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="internships.html">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+<!-- HERO CAROUSEL -->
+<section class="hero-carousel">
+  <div class="carousel-slide active" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c');">
+    <div class="carousel-content">
+      <h1>Industry-Oriented Training</h1>
+      <p>Learn skills demanded by real companies</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide" style="background-image:url('https://images.unsplash.com/photo-1556761175-4b46a572b786');">
+    <div class="carousel-content">
+      <h1>Expert Mentorship</h1>
+      <p>Guidance from experienced professionals</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide" style="background-image:url('https://images.unsplash.com/photo-1531482615713-2afd69097998');">
+    <div class="carousel-content">
+      <h1>Career-Focused Learning</h1>
+      <p>Projects, certification & placement support</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENTOR MESSAGE -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Message From Our Mentor</h2>
+    </div>
+
+    <div class="project-card" style="max-width:900px;margin:auto;">
+      <p>
+        At <strong>Iword Technology</strong>, our mission is to bridge the gap
+        between academic knowledge and industry requirements.
+        We focus on practical exposure, confidence building, and
+        career readiness for every learner.
+      </p>
+      <p style="margin-top:15px;">
+        — <strong>Training & Placement Head</strong><br>
+        Iword Technology
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section stats">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose Our Training?</h2>
+      <p>We prepare you for real-world success</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <i class="fas fa-user-tie fa-2x"></i>
+        <p>Industry Mentors</p>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-project-diagram fa-2x"></i>
+        <p>Live Projects</p>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-certificate fa-2x"></i>
+        <p>Verified Certification</p>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-briefcase fa-2x"></i>
+        <p>Placement Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE PROVIDE -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h2>What We Provide in Training</h2>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-item">✔ Structured Curriculum</div>
+      <div class="stat-item">✔ Hands-on Assignments</div>
+      <div class="stat-item">✔ Resume & Interview Prep</div>
+      <div class="stat-item">✔ Internship Opportunities</div>
+      <div class="stat-item">✔ Flexible Timings</div>
+      <div class="stat-item">✔ Doubt-Solving Sessions</div>
+      <div class="stat-item">✔ Placement Assistance</div>
+      <div class="stat-item">✔ Lifetime Access to Materials</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+<div class="container">
+<div class="contact-grid">
+
+  <!-- CTA CONTACT CARD -->
+<div class="contact-card contact-cta-card">
+  <h2>Let’s Talk About Your Career</h2>
+
+  <p style="margin:15px 0; color:#6b7280;">
+    Have questions about courses, internships, training programs,
+    or placements? Our team is ready to guide you.
+  </p>
+
+  <ul class="contact-cta-points">
+    <li><i class="fas fa-check-circle"></i> Internship & Course Enquiries</li>
+    <li><i class="fas fa-check-circle"></i> Training & Placement Support</li>
+    <li><i class="fas fa-check-circle"></i> Career Guidance</li>
+    <li><i class="fas fa-check-circle"></i> Quick Response Team</li>
+  </ul>
+
+  <a href="contact.html" class="btn-send cta-btn">
+    <i class="fas fa-paper-plane"></i> Go to Contact Form
+  </a>
+</div>
+
+
+  <!-- INFO -->
+  <div class="contact-card">
+    <h2>Contact Information</h2>
+
+    <div class="contact-info-item">
+      <i class="fas fa-map-marker-alt"></i>
+      <p>Nagpur, Maharashtra, India</p>
+    </div>
+
+    <div class="contact-info-item">
+      <i class="fas fa-phone"></i>
+      <p>+91 7378997339</p>
+    </div>
+
+    <div class="contact-info-item">
+      <i class="fas fa-envelope"></i>
+      <p>info@iwordtech.com</p>
+    </div>
+
+    <iframe
+      src="https://www.google.com/maps?q=21.129594,79.12155&z=14&output=embed"
+      width="100%"
+      height="220"
+      style="border:0;border-radius:14px;"
+      loading="lazy">
+    </iframe>
+  </div>
+
+</div>
+</div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-about">
+              <div class="footer-about-icon">IT</div>
+              <div class="footer-about-text">Iword Technology</div>
+            </div>
+            <p>
+              Empowering students and professionals through innovative training
+              and internship programs.
+            </p>
+            <div style="display: flex; gap: 15px; margin-top: 20px">
+              <i class="fas fa-envelope" style="color: #9ca3af"></i>
+              <i class="fas fa-phone" style="color: #9ca3af"></i>
+              <i class="fas fa-map-marker-alt" style="color: #9ca3af"></i>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="about.html">About Us</a>
+              <a href="courses.html">Courses</a>
+              <a href="internships.html">Internships</a>
+              <a href="training.html">Training</a>
+              <a href="projects.html">Projects</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul class="footer-services">
+              <li>Corporate Training</li>
+              <li>Student Internships</li>
+              <li>Placement Assistance</li>
+              <li>Project Development</li>
+              <li>Certification Programs</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>Guru dev Nagar,Nagpur-440001,Maharashtra,India</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>+91 9373488196</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>info@iword.in</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          &copy; 2026 Iword Technology Pvt. Ltd. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+<!-- JS -->
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact.js"></script>
+
+<!-- SIMPLE CAROUSEL SCRIPT -->
+<script>
+  const slides = document.querySelectorAll('.carousel-slide');
+  let index = 0;
+
+  setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+  }, 4000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "title": "E-commerce Platform",
+    "category": "web",
+    "technologies": ["React", "Node.js", "MongoDB"],
+    "description": "A full-featured e-commerce platform with product listing, shopping cart, payment integration, and order management."
+  },
+  {
+    "title": "Healthcare Management System",
+    "category": "enterprise",
+    "technologies": ["Java", "Spring Boot", "MySQL"],
+    "description": "A comprehensive system to manage patient records, appointments, billing, and staff allocation for healthcare facilities."
+  },
+  {
+    "title": "Fitness Tracking App",
+    "category": "mobile",
+    "technologies": ["Flutter", "Firebase"],
+    "description": "A mobile app that tracks workouts, monitors calories, and provides fitness recommendations based on user activity."
+  },
+  {
+    "title": "AI Chatbot",
+    "category": "ai",
+    "technologies": ["Python", "TensorFlow", "NLTK"],
+    "description": "An intelligent chatbot capable of answering user queries using natural language processing and AI algorithms."
+  },
+  {
+    "title": "Inventory Management System",
+    "category": "enterprise",
+    "technologies": ["PHP", "Laravel", "MySQL"],
+    "description": "A system to track inventory levels, manage suppliers, generate reports, and optimize stock in real-time."
+  },
+  {
+    "title": "Social Media Dashboard",
+    "category": "web",
+    "technologies": ["Vue.js", "Node.js", "MongoDB"],
+    "description": "A dashboard for social media analytics, tracking engagement metrics, followers, and content performance."
+  },
+  {
+    "title": "Online Learning Platform",
+    "category": "web",
+    "technologies": ["Angular", "Firebase", "Stripe API"],
+    "description": "A platform offering online courses with video lessons, quizzes, certificates, and payment integration for premium content."
+  },
+  {
+    "title": "Restaurant Management App",
+    "category": "mobile",
+    "technologies": ["React Native", "Firebase"],
+    "description": "A mobile app to manage restaurant orders, table bookings, menu updates, and customer feedback in real-time."
+  },
+  {
+    "title": "Project Management Tool",
+    "category": "enterprise",
+    "technologies": ["Django", "PostgreSQL", "Docker"],
+    "description": "A tool to manage projects, tasks, team collaboration, deadlines, and reporting for corporate teams."
+  },
+  {
+    "title": "Weather Forecast App",
+    "category": "mobile",
+    "technologies": ["Flutter", "OpenWeather API"],
+    "description": "A mobile app that shows real-time weather updates, forecasts, and notifications based on user location."
+  },
+  {
+    "title": "Blockchain Voting System",
+    "category": "ai",
+    "technologies": ["Solidity", "Ethereum", "Web3.js"],
+    "description": "A decentralized voting system that ensures security, transparency, and immutability using blockchain technology."
+  },
+  {
+    "title": "Portfolio Website Builder",
+    "category": "web",
+    "technologies": ["Next.js", "Tailwind CSS", "Vercel"],
+    "description": "A platform that allows users to create and deploy professional portfolio websites with customizable templates."
+  }
+]

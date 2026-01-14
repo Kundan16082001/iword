@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Internship Opportunities | Iword Technology</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ICONS & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* INTERNSHIP GRID */
+    .internship-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .internship-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform .3s;
+    }
+
+    .internship-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .internship-card img {
+      width: 250px;
+      height: 250px;
+      object-fit: contain;
+      object-position: center;
+      margin: auto
+    }
+
+    .internship-card h3 {
+      margin: 12px 0 6px;
+    }
+
+    .apply-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 22px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    /* FILTERS */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: 1px solid var(--primary);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .search-box {
+      margin-top: 20px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 12px 45px 12px 15px;
+      border-radius: 30px;
+      border: 1px solid #ccc;
+    }
+
+    .search-box i {
+      position: absolute;
+      right: 30px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.6);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-content {
+      background: #fff;
+      padding: 30px;
+      width: 90%;
+      max-width: 480px;
+      border-radius: 16px;
+    }
+
+    .close-btn {
+      float: right;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* TABLE */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background: #f5f7fb;
+    }
+  </style>
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="internships.html" class="active">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+<!-- INTERNSHIP SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Internship Programs</h2>
+      <p>Free Internship for Everyone – Industry Ready Experience</p>
+    </div>
+
+    <!-- FILTER + SEARCH -->
+    <div class="filter-bar" id="filters">
+      <button class="filter-btn active" data-domain="all">All</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search internship..." />
+    </div>
+
+    <!-- GRID -->
+    <div class="internship-grid" id="internshipGrid"></div>
+  </div>
+</section>
+
+<!-- COMPLETED STUDENTS TABLE -->
+<section class="section" style="background:#f9fafb">
+  <div class="container">
+    <div class="section-title">
+      <h2>Internship Completion – 2025</h2>
+      <p>Students successfully placed after internship</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Student Name</th>
+          <th>Domain</th>
+          <th>Company</th>
+          <th>CTC</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Amit Sharma</td><td>Full Stack</td><td>TCS</td><td>₹4.5 LPA</td></tr>
+        <tr><td>Pooja Verma</td><td>Data Science</td><td>Infosys</td><td>₹6.2 LPA</td></tr>
+        <tr><td>Rahul Patil</td><td>Java</td><td>Wipro</td><td>₹5.1 LPA</td></tr>
+        <tr><td>Neha Gupta</td><td>UI/UX</td><td>Accenture</td><td>₹4.8 LPA</td></tr>
+        <tr><td>Sahil Khan</td><td>Power BI</td><td>Deloitte</td><td>₹7.0 LPA</td></tr>
+        <tr><td>Ritika Joshi</td><td>HR (MBA)</td><td>HUL</td><td>₹6.5 LPA</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- APPLY MODAL -->
+<div class="modal" id="applyModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">×</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <ul id="modalDetails"></ul>
+    <a href="contact.html" class="apply-btn">Apply Now</a>
+  </div>
+</div>
+
+<!-- letter sampole images here -->
+ <!-- Internship Letter Section -->
+<section class="section" style="background:#f9fafb">
+  <div class="container">
+    <div class="section-title">
+      <h2>Internship Offer & Completion Letters</h2>
+      <p>Official letters issued to students after selection and successful completion</p>
+    </div>
+
+    <div class="internship-grid">
+      <div class="internship-card" style="text-align:center">
+        <img src="assets/images/letters/letter2.png" 
+             alt="Internship Offer Letter"
+             style="width:100%;border-radius:12px;margin-bottom:10px">
+        <h4>Internship Offer Letter</h4>
+        <p>Issued on selection</p>
+      </div>
+
+      <div class="internship-card" style="text-align:center">
+        <img src="assets/images/letters/completion.png" 
+             alt="Internship Completion Letter"
+             style="width:100%;border-radius:12px;margin-bottom:10px">
+        <h4>Internship Completion Letter</h4>
+        <p>Issued after completion</p>
+      </div>
+
+      <div class="internship-card" style="text-align:center">
+        <img src="assets/images/letters/letter head.png" 
+             alt="Letter of Recommendation"
+             style="width:100%;border-radius:12px;margin-bottom:10px">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER (same as index.html) -->
+<footer>
+  <div class="container">
+    <p style="text-align:center;">© 2026 Iword Technology Pvt. Ltd.</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script>
+let internships = [];
+let activeDomain = "all";
+
+fetch("assets/data/internships.json")
+  .then(res => res.json())
+  .then(data => {
+    internships = data;
+    createFilters();
+    renderInternships();
+  });
+
+function createFilters() {
+  const filters = document.getElementById("filters");
+  [...new Set(internships.map(i => i.domain))].forEach(domain => {
+    const btn = document.createElement("button");
+    btn.className = "filter-btn";
+    btn.textContent = domain;
+    btn.onclick = () => {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeDomain = domain;
+      renderInternships();
+    };
+    filters.appendChild(btn);
+  });
+}
+
+document.getElementById("searchInput").addEventListener("input", renderInternships);
+
+function renderInternships() {
+  const grid = document.getElementById("internshipGrid");
+  const search = document.getElementById("searchInput").value.toLowerCase();
+  grid.innerHTML = "";
+
+  internships
+    .filter(i =>
+      (activeDomain === "all" || i.domain === activeDomain) &&
+      i.title.toLowerCase().includes(search)
+    )
+    .forEach(i => {
+      grid.innerHTML += `
+        <div class="internship-card">
+          <img src="${i.logo}">
+          <h3>${i.title}</h3>
+          <p>${i.description}</p>
+          <p><strong>Duration:</strong> ${i.duration}</p>
+          <span class="apply-btn" onclick='openModal(${JSON.stringify(i)})'>Apply Now</span>
+        </div>
+      `;
+    });
+}
+
+function openModal(i) {
+  document.getElementById("applyModal").style.display = "flex";
+  document.getElementById("modalTitle").innerText = i.title;
+  document.getElementById("modalDesc").innerText = i.description;
+  document.getElementById("modalDetails").innerHTML = `
+    <li><strong>Domain:</strong> ${i.domain}</li>
+    <li><strong>Mode:</strong> ${i.mode}</li>
+    <li><strong>Eligibility:</strong> ${i.eligibility}</li>
+    <li><strong>CTC:</strong> ${i.ctcAfterPlacement}</li>
+  `;
+}
+
+function closeModal() {
+  document.getElementById("applyModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>

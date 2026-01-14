@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Courses | Iword Technology</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+  <i class="fab fa-whatsapp fa-2xl"></i>
+</a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html"  class="active">Courses</a>
+                    <a href="internships.html">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Industry-Ready Courses</h1>
+    <p>Affordable • Practical • Placement-Focused</p>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Courses</h2>
+      <p>Learn skills that companies actually need</p>
+    </div>
+
+    <div class="courses-grid" id="coursesGrid">
+      <!-- Loaded dynamically -->
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section stats">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose Iword Technology?</h2>
+      <p>Outcome-driven learning, not just theory</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <h3><i class="fas fa-user-tie"></i></h3>
+        <p>Industry Trainers</p>
+      </div>
+      <div class="stat-item">
+        <h3><i class="fas fa-code"></i></h3>
+        <p>Live Projects</p>
+      </div>
+      <div class="stat-item">
+        <h3><i class="fas fa-rupee-sign"></i></h3>
+        <p>Affordable Fees</p>
+      </div>
+      <div class="stat-item">
+        <h3><i class="fas fa-briefcase"></i></h3>
+        <p>Placement Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section class="section">
+  <div class="container" style="text-align:center;">
+    <div class="section-title">
+      <h2>Certification</h2>
+      <p>Industry-recognized & verifiable certificate</p>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1589330694653-ded6df03f754"
+      alt="Certificate"
+      style="max-width:420px;width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.1);"
+    >
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-col">
+        <div class="footer-about">
+          <div class="footer-about-icon">IT</div>
+          <div class="footer-about-text">Iword Technology</div>
+        </div>
+        <p>Empowering students with real-world skills and careers.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="internships.html">Internships</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <div class="footer-contact-item">
+          <i class="fas fa-phone footer-contact-icon"></i>
+          +91 9373488196
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope footer-contact-icon"></i>
+          info@iword.in
+        </div>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Iword Technology Pvt. Ltd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- COURSE MODAL -->
+<div class="modal" id="courseModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeCourseModal()">&times;</span>
+
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+
+    <p><strong>Duration:</strong> <span id="modalDuration"></span></p>
+    <p><strong>Price:</strong> <span id="modalPrice"></span></p>
+
+    <h4>Skills Covered</h4>
+    <ul id="modalSkills"></ul>
+
+    <h4>Benefits</h4>
+    <ul id="modalBenefits"></ul>
+
+    <a href="contact.html" class="btn" style="width:100%;margin-top:15px;">
+      Apply Now
+    </a>
+  </div>
+</div>
+
+<!-- JS -->
+<script src="assets/js/main.js"></script>
+<script src="assets/js/courses.js"></script>
+
+</body>
+</html>

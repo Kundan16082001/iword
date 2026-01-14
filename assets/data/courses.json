@@ -1,0 +1,110 @@
+[
+  {
+    "title": "Full Stack Web Development",
+    "duration": "6 months",
+    "price": "₹45,000",
+    "affordableFees": "₹20,000 upfront, rest in installments",
+    "description": "Learn modern web development with HTML, CSS, JavaScript, React, Node.js, and MongoDB.",
+    "skillsCovered": ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
+    "benefits": ["Hands-on Projects", "Certificate", "Placement Assistance"]
+  },
+  {
+    "title": "Data Science & AI",
+    "duration": "8 months",
+    "price": "₹65,000",
+    "affordableFees": "₹25,000 upfront, rest in installments",
+    "description": "Master data analysis, machine learning, AI models, and Python libraries like Pandas and Scikit-learn.",
+    "skillsCovered": ["Python", "Machine Learning", "AI", "Data Analysis", "Pandas", "NumPy"],
+    "benefits": ["Hands-on Projects", "Certificate", "Placement Assistance"]
+  },
+  {
+    "title": "Mobile App Development",
+    "duration": "5 months",
+    "price": "₹40,000",
+    "affordableFees": "₹15,000 upfront, rest in installments",
+    "description": "Develop Android and iOS applications using Flutter and React Native.",
+    "skillsCovered": ["Flutter", "React Native", "Firebase", "Dart", "UI/UX Design"],
+    "benefits": ["Hands-on Projects", "Certificate", "Internship Opportunities"]
+  },
+  {
+    "title": "UI/UX Design",
+    "duration": "4 months",
+    "price": "₹25,000",
+    "affordableFees": "₹10,000 upfront, rest in installments",
+    "description": "Learn user interface and user experience design with tools like Figma and Adobe XD.",
+    "skillsCovered": ["Figma", "Adobe XD", "Wireframing", "Prototyping", "User Research"],
+    "benefits": ["Portfolio Projects", "Certificate", "Mentorship"]
+  },
+  {
+    "title": "Cloud Computing",
+    "duration": "5 months",
+    "price": "₹50,000",
+    "affordableFees": "₹20,000 upfront, rest in installments",
+    "description": "Gain expertise in cloud platforms like AWS, Azure, Docker, and Kubernetes.",
+    "skillsCovered": ["AWS", "Azure", "Docker", "Kubernetes", "CI/CD"],
+    "benefits": ["Hands-on Cloud Projects", "Certificate", "Placement Assistance"]
+  },
+  {
+    "title": "Cybersecurity",
+    "duration": "3 months",
+    "price": "₹30,000",
+    "affordableFees": "₹12,000 upfront, rest in installments",
+    "description": "Learn ethical hacking, network security, and cybersecurity best practices.",
+    "skillsCovered": ["Ethical Hacking", "Network Security", "Python", "Penetration Testing"],
+    "benefits": ["Hands-on Labs", "Certificate", "Internship Opportunities"]
+  },
+  {
+    "title": "AI & Machine Learning Advanced",
+    "duration": "6 months",
+    "price": "₹70,000",
+    "affordableFees": "₹30,000 upfront, rest in installments",
+    "description": "Deep dive into AI algorithms, neural networks, and advanced ML projects.",
+    "skillsCovered": ["Python", "TensorFlow", "PyTorch", "Deep Learning", "Data Modeling"],
+    "benefits": ["Research Projects", "Certificate", "Placement Assistance"]
+  },
+  {
+    "title": "Blockchain Development",
+    "duration": "4 months",
+    "price": "₹55,000",
+    "affordableFees": "₹20,000 upfront, rest in installments",
+    "description": "Develop decentralized applications and smart contracts using Solidity and Ethereum.",
+    "skillsCovered": ["Solidity", "Ethereum", "Web3.js", "Smart Contracts"],
+    "benefits": ["Hands-on Projects", "Certificate", "Internship Opportunities"]
+  },
+  {
+    "title": "Internet of Things (IoT)",
+    "duration": "3 months",
+    "price": "₹35,000",
+    "affordableFees": "₹15,000 upfront, rest in installments",
+    "description": "Work on IoT devices, sensors, and automation systems using Arduino and Raspberry Pi.",
+    "skillsCovered": ["Arduino", "Raspberry Pi", "Sensors", "Python", "IoT Projects"],
+    "benefits": ["Hands-on Projects", "Certificate", "Internship Opportunities"]
+  },
+  {
+    "title": "Digital Marketing",
+    "duration": "2 months",
+    "price": "₹20,000",
+    "affordableFees": "₹8,000 upfront, rest in installments",
+    "description": "Learn SEO, social media marketing, Google Ads, and content strategy.",
+    "skillsCovered": ["SEO", "Social Media", "Content Marketing", "Google Ads"],
+    "benefits": ["Portfolio Projects", "Certificate", "Internship Opportunities"]
+  },
+  {
+    "title": "Robotics & Automation",
+    "duration": "5 months",
+    "price": "₹60,000",
+    "affordableFees": "₹25,000 upfront, rest in installments",
+    "description": "Build and program robots and automation systems using sensors and AI.",
+    "skillsCovered": ["Arduino", "Python", "AI", "Sensors", "Automation"],
+    "benefits": ["Hands-on Projects", "Certificate", "Placement Assistance"]
+  },
+  {
+    "title": "DevOps Engineering",
+    "duration": "4 months",
+    "price": "₹50,000",
+    "affordableFees": "₹20,000 upfront, rest in installments",
+    "description": "Master CI/CD pipelines, Docker, Kubernetes, and cloud deployment strategies.",
+    "skillsCovered": ["CI/CD", "Docker", "Kubernetes", "AWS", "Azure"],
+    "benefits": ["Hands-on Projects", "Certificate", "Placement Assistance"]
+  }
+]

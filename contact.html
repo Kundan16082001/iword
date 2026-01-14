@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | Iword Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<style>
+.contact-section{
+  padding:80px 0;
+}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+.contact-card{
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.contact-card h2{
+  margin-bottom:20px;
+}
+.form-group{
+  margin-bottom:18px;
+}
+.form-group label{
+  display:block;
+  font-weight:600;
+  margin-bottom:6px;
+}
+.form-group input,
+.form-group textarea{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+textarea{resize:none;height:120px}
+
+.contact-info-item{
+  display:flex;
+  gap:15px;
+  margin-bottom:20px;
+}
+.contact-info-item i{
+  font-size:20px;
+  color:var(--primary);
+}
+.btn-send{
+  width:100%;
+  padding:14px;
+  border-radius:30px;
+  border:none;
+  background:var(--primary);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+.status-msg{
+  margin-top:15px;
+  font-weight:600;
+}
+@media(max-width:768px){
+  .contact-grid{grid-template-columns:1fr}
+}
+/* ================= FOOTER ================= */
+footer{
+  background:#111;color:#ccc;padding:50px 0
+}
+.footer-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px
+}
+footer h4{color:#fff;margin-bottom:15px}
+footer a{color:#ccc;text-decoration:none;display:block;margin:6px 0}
+footer a:hover{color:#fff}
+.footer-bottom{
+  text-align:center;margin-top:30px;
+  border-top:1px solid #333;padding-top:15px;font-size:14px
+}
+</style>
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="internships.html">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+    <div class="container">
+    <div class="contact-grid">
+
+    <!-- FORM -->
+    <div class="contact-card">
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm">
+        <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" name="from_name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" name="from_email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Subject</label>
+            <input type="text" name="subject" required>
+        </div>
+
+        <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-send">
+            <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+
+        <div class="status-msg" id="statusMsg"></div>
+        </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-card">
+        <h2>Contact Information</h2>
+
+        <div class="contact-info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <p>Nagpur, Maharashtra, India</p>
+        </div>
+
+        <div class="contact-info-item">
+        <i class="fas fa-phone"></i>
+        <p>+91 7378997339</p>
+        </div>
+
+        <div class="contact-info-item">
+        <i class="fas fa-envelope"></i>
+        <p>info@iwordtech.com</p>
+        </div>
+
+        <iframe
+        src="https://www.google.com/maps?q=21.129594,79.12155&z=14&output=embed"
+        width="100%"
+        height="220"
+        style="border:0;border-radius:14px;"
+        loading="lazy">
+        </iframe>
+    </div>
+
+    </div>
+    </div>
+    </section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid" style="gap:40px; align-items:flex-start;">
+      <div>
+        <h2>IWord Technology Pvt Ltd.</h2>
+        <hr><br>
+        <p>Free Internship for Everyone</p>
+        <p>Nagpur, Maharashtra</p>
+        <p>📞 +91 7378997339</p>
+        <p>✉️ info@iwordtechnology.com</p>
+      </div>
+      
+      <div>
+        <h4>Quick Links</h4>
+        <a href="about.html">About</a>
+        <a href="internships.html">Internships</a>
+        <a href="placements.html">Placements</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      
+      <div>
+        <h4>Our Location</h4>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.648565064136!2d79.11936107516697!3d21.12959418596473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c993a4f58c41%3A0x5aeae9f214d1c88!2sI%20Word%20Technology!5e0!3m2!1sen!2sin!4v1705012345678!5m2!1sen!2sin" 
+        width="100%" height="300" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy">
+      </iframe>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 I Word Technology. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact.js"></script>
+
+</body>
+</html>

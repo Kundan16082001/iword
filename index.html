@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iword Technology Pvt. Ltd. - Official Website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <style>
+    .contact-section{
+  padding:80px 0;
+}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+.contact-card{
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.contact-card h2{
+  margin-bottom:20px;
+}
+.form-group{
+  margin-bottom:18px;
+}
+.form-group label{
+  display:block;
+  font-weight:600;
+  margin-bottom:6px;
+}
+.form-group input,
+.form-group textarea{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+textarea{resize:none;height:120px}
+
+.contact-info-item{
+  display:flex;
+  gap:15px;
+  margin-bottom:20px;
+}
+.contact-info-item i{
+  font-size:20px;
+  color:var(--primary);
+}
+.btn-send{
+  width:100%;
+  padding:14px;
+  border-radius:30px;
+  border:none;
+  background:var(--primary);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+.status-msg{
+  margin-top:15px;
+  font-weight:600;
+}
+@media(max-width:768px){
+  .contact-grid{grid-template-columns:1fr}
+}
+  </style>
+  <body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="internships.html">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hero-bg" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">🎓 Free Internship Program</span>
+
+          <h1>
+            Build Your Career with <br>
+            <span class="highlight">Real Industry Experience</span>
+          </h1>
+
+          <h2>Academic Years 2025 • 2026 • 2027</h2>
+
+          <p class="hero-domains">
+            Full Stack • Salesforce • Cyber Security • Python • Data Science • AI/ML <br>
+            MBA Internships (Marketing • Sales • HR • Finance)
+          </p>
+
+          <p class="hero-subtext">
+            Work on live projects, earn internship certification, and get
+            placement-ready — <strong>without paying any fees</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#internships" class="btn btn-primary">
+              🚀 Explore Internships
+            </a>
+            <a href="#courses" class="btn btn-outline">
+              📘 View Courses
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="section services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Comprehensive Services</h2>
+          <p>
+            We offer end-to-end solutions for students and professionals looking
+            to advance their careers in technology.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>Training Programs</h3>
+            <p>Industry-aligned curriculum with hands-on projects</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h3>Internships</h3>
+            <p>Real-world experience with stipend and mentorship</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Placement Support</h3>
+            <p>100+ hiring partners and dedicated placement cell</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3 data-count="5000">0</h3>
+            <p>Students Trained</p>
+          </div>
+          <div class="stat-item">
+            <h3 data-count="200">0</h3>
+            <p>Corporate Clients</p>
+          </div>
+          <div class="stat-item">
+            <h3 data-count="95">0</h3>
+            <p>Placement Rate <span style="font-weight: bolder;">%</span></p>
+          </div>
+          <div class="stat-item">
+            <h3 data-count="50">0</h3>
+            <p>Industry Experts</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section class="section" id="internships">
+    <div class="container">
+        <div class="section-title">
+        <h2>Internship Opportunities</h2>
+        <p>Free Internship for Everyone</p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filters" id="internshipFilters">
+        <button class="filter-btn active" data-domain="all">All</button>
+        </div>
+
+        <!-- INTERNSHIP CARDS -->
+        <div class="internship-grid" id="internshipGrid"></div>
+    </div>
+    </section>
+
+    <!-- APPLY MODAL -->
+    <div class="modal" id="applyModal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">×</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+
+        <ul id="modalDetails"></ul>
+
+        <a href="contact.html" class="hero-btn">Apply Now</a>
+    </div>
+    </div>
+
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>Student & Company Projects</h2>
+          <p>
+            Explore innovative projects developed by our students and company
+            teams
+          </p>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="enterprise">
+            Enterprise
+          </button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+        </div>
+
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input
+            type="text"
+            id="projectSearch"
+            placeholder="Search projects..."
+          />
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projects will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Courses</h2>
+          <p>Comprehensive training programs designed by industry experts</p>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Course cards will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section class="section" id="placements">
+      <div class="container">
+        <div class="section-title">
+          <h2>Student Placements</h2>
+          <p>Our success stories and placement statistics</p>
+        </div>
+
+        <div class="charts-container">
+          <div class="chart-card">
+            <h3>Placement Statistics (Year-wise)</h3>
+            <div class="chart-container">
+              <canvas id="placementChart"></canvas>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <h3>Placement Rate Distribution</h3>
+            <div class="chart-container">
+              <canvas id="placementPieChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <h2>Our Hiring Partners</h2>
+          <p>Companies that trust our training and hire our students</p>
+        </div>
+
+        <div class="companies-grid">
+          <div class="company-logo">
+            <img
+              src="assets/images/gobaket.png"
+              alt="Company 1"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/kizora.png"
+              alt="Company 2"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/msa.png"
+              alt="Company 3"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/perpetual.png"
+              alt="Company 4"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/tech_mahindra.png"
+              alt="Company 5"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/wipro.png"
+              alt="Company 6"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/xenocode.png"
+              alt="Company 7"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/kpmg.png"
+              alt="Company 8"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/hexaware.png"
+              alt="Company 9"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/technolobase.webp"
+              alt="Company 10"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/hdfc.png"
+              alt="Company 11"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/milkbasket.png"
+              alt="Company 12"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/perficient.png"
+              alt="Company 13"
+            />
+          </div>
+          <div class="company-logo">
+            <img
+              src="assets/images/shivkailash.png"
+              alt="Company 14"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section class="section" id="blogs">
+      <div class="container">
+        <div class="section-title">
+          <h2>Technical Blogs</h2>
+          <p>Insights, tutorials, and updates from our experts</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Getting Started with React Hooks</h3>
+            <div class="internship-detail" style="margin: 15px 0">
+              <i class="far fa-calendar"></i>
+              <span>Jan 5, 2026</span>
+            </div>
+            <p>Learn how to use React Hooks to simplify your components...</p>
+            <div class="project-links" style="margin-top: 20px">
+              <a href="#">Read More <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Building RESTful APIs with Node.js</h3>
+            <div class="internship-detail" style="margin: 15px 0">
+              <i class="far fa-calendar"></i>
+              <span>Dec 28, 2025</span>
+            </div>
+            <p>Step-by-step guide to creating robust APIs...</p>
+            <div class="project-links" style="margin-top: 20px">
+              <a href="#">Read More <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Machine Learning Basics for Beginners</h3>
+            <div class="internship-detail" style="margin: 15px 0">
+              <i class="far fa-calendar"></i>
+              <span>Dec 20, 2025</span>
+            </div>
+            <p>Understanding fundamental ML concepts...</p>
+            <div class="project-links" style="margin-top: 20px">
+              <a href="#">Read More <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Us</h2>
+          <p>Learn about our journey, mission, and vision</p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto">
+          <div class="course-card" style="margin-bottom: 30px">
+            <div class="course-header">
+              <h3>Company Overview</h3>
+            </div>
+            <div class="course-details">
+              <p>
+                Iword Technology Pvt. Ltd. is a premier technology training and
+                development company founded in 2020. We specialize in providing
+                industry-relevant training programs, internships, and placement
+                assistance to students and professionals across India.
+              </p>
+              <p style="margin-top: 15px">
+                Our mission is to bridge the gap between academic learning and
+                industry requirements by providing hands-on experience with
+                cutting-edge technologies and real-world projects.
+              </p>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              gap: 30px;
+              margin-bottom: 30px;
+            "
+          >
+            <div class="course-card">
+              <div class="course-header">
+                <h3>Our Mission</h3>
+              </div>
+              <div class="course-details">
+                <p>
+                  To empower individuals with practical skills and knowledge
+                  that enable them to excel in the ever-evolving technology
+                  landscape and contribute meaningfully to the industry.
+                </p>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-header">
+                <h3>Our Vision</h3>
+              </div>
+              <div class="course-details">
+                <p>
+                  To become the most trusted partner for technology education
+                  and career development in India, recognized for excellence in
+                  training quality and student outcomes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="course-card"
+            style="background: linear-gradient(135deg, #f0f9ff, #e0f2fe)"
+          >
+            <div class="course-header">
+              <h3>Founder's Message</h3>
+            </div>
+            <div class="course-details">
+              <div style="display: flex; gap: 20px; align-items: flex-start">
+                <div
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    background: var(--primary);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+                <div>
+                  <p style="font-style: italic; color: var(--dark)">
+                    "At Iword Technology, we believe that practical experience
+                    is the key to mastering technology. Our programs are
+                    designed not just to teach concepts, but to build confidence
+                    through real-world application. Every student who walks
+                    through our doors becomes part of our extended family, and
+                    their success is our greatest achievement."
+                  </p>
+                  <p
+                    style="
+                      margin-top: 15px;
+                      font-weight: 600;
+                      color: var(--primary);
+                    "
+                  >
+                    - Founder & CEO
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+<div class="container">
+<div class="contact-grid">
+
+  <!-- CTA CONTACT CARD -->
+<div class="contact-card contact-cta-card">
+  <h2>Let’s Talk About Your Career</h2>
+
+  <p style="margin:15px 0; color:#6b7280;">
+    Have questions about courses, internships, training programs,
+    or placements? Our team is ready to guide you.
+  </p>
+
+  <ul class="contact-cta-points">
+    <li><i class="fas fa-check-circle"></i> Internship & Course Enquiries</li>
+    <li><i class="fas fa-check-circle"></i> Training & Placement Support</li>
+    <li><i class="fas fa-check-circle"></i> Career Guidance</li>
+    <li><i class="fas fa-check-circle"></i> Quick Response Team</li>
+  </ul>
+
+  <a href="contact.html" class="btn-send cta-btn">
+    <i class="fas fa-paper-plane"></i> Go to Contact Form
+  </a>
+</div>
+
+
+  <!-- INFO -->
+  <div class="contact-card">
+    <h2>Contact Information</h2>
+
+    <div class="contact-info-item">
+      <i class="fas fa-map-marker-alt"></i>
+      <p>Nagpur, Maharashtra, India</p>
+    </div>
+
+    <div class="contact-info-item">
+      <i class="fas fa-phone"></i>
+      <p>+91 7378997339</p>
+    </div>
+
+    <div class="contact-info-item">
+      <i class="fas fa-envelope"></i>
+      <p>info@iwordtech.com</p>
+    </div>
+
+    <iframe
+      src="https://www.google.com/maps?q=21.129594,79.12155&z=14&output=embed"
+      width="100%"
+      height="220"
+      style="border:0;border-radius:14px;"
+      loading="lazy">
+    </iframe>
+  </div>
+
+</div>
+</div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-about">
+              <div class="footer-about-icon">IT</div>
+              <div class="footer-about-text">Iword Technology</div>
+            </div>
+            <p>
+              Empowering students and professionals through innovative training
+              and internship programs.
+            </p>
+            <div style="display: flex; gap: 15px; margin-top: 20px">
+              <i class="fas fa-envelope" style="color: #9ca3af"></i>
+              <i class="fas fa-phone" style="color: #9ca3af"></i>
+              <i class="fas fa-map-marker-alt" style="color: #9ca3af"></i>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="about.html">About Us</a>
+              <a href="courses.html">Courses</a>
+              <a href="internships.html">Internships</a>
+              <a href="training.html">Training</a>
+              <a href="projects.html">Projects</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul class="footer-services">
+              <li>Corporate Training</li>
+              <li>Student Internships</li>
+              <li>Placement Assistance</li>
+              <li>Project Development</li>
+              <li>Certification Programs</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>Guru dev Nagar,Nagpur-440001,Maharashtra,India</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>+91 9373488196</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>info@iword.in</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          &copy; 2026 Iword Technology Pvt. Ltd. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+<!-- COURSE MODAL -->
+<div class="modal" id="courseModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeCourseModal()">&times;</span>
+
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+
+    <p><strong>Duration:</strong> <span id="modalDuration"></span></p>
+    <p><strong>Price:</strong> <span id="modalPrice"></span></p>
+
+    <h4>Skills Covered</h4>
+    <ul id="modalSkills"></ul>
+
+    <h4>Benefits</h4>
+    <ul id="modalBenefits"></ul>
+
+    <a href="contact.html" class="btn" style="width:100%;margin-top:15px;">
+      Apply Now
+    </a>
+  </div>
+</div>
+
+
+    <!-- JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/internships.js"></script>
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/courses.js"></script>
+
+  </body>
+</html>

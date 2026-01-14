@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Projects | IWord Technology</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/project.css">
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9373488196" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                     <img src="https://i.postimg.cc/dVy9D3Wh/iword-logo-removebg-preview.png" alt="Iword Technology Logo" style="height: 40px;">
+                    <div class="logo-text">Iword Technology</div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="internships.html">Internships</a>
+                    <a href="training.html">Training</a>
+                    <a href="projects.html" class="active">Projects</a>
+                    <a href="placements.html">Placements</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+<!-- ================= HERO ================= -->
+<section class="page-hero"">
+  <div class="container">
+    <h1>Student & Company Projects</h1>
+    <p>Industry-ready projects built by our interns & development teams</p>
+  </div>
+</section>
+
+<!-- ================= PROJECT STATUS BAR ================= -->
+<section class="project-stats">
+  <div class="container stats-grid">
+    <div class="stat-box">
+      <h2 data-count="152">0</h2>
+      <p>Total Projects</p>
+    </div>
+    <div class="stat-box">
+      <h2 data-count="122">0</h2>
+      <p>Student Projects</p>
+    </div>
+    <div class="stat-box">
+      <h2 data-count="30">0</h2>
+      <p>Company Projects</p>
+    </div>
+    <div class="stat-box">
+      <h2 data-count="8">0</h2>
+      <p>Domains Covered</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>Student & Company Projects</h2>
+          <p>
+            Explore innovative projects developed by our students and company
+            teams
+          </p>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="enterprise">
+            Enterprise
+          </button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+        </div>
+
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input
+            type="text"
+            id="projectSearch"
+            placeholder="Search projects..."
+          />
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projects will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-about">
+              <div class="footer-about-icon">IT</div>
+              <div class="footer-about-text">Iword Technology</div>
+            </div>
+            <p>
+              Empowering students and professionals through innovative training
+              and internship programs.
+            </p>
+            <div style="display: flex; gap: 15px; margin-top: 20px">
+              <i class="fas fa-envelope" style="color: #9ca3af"></i>
+              <i class="fas fa-phone" style="color: #9ca3af"></i>
+              <i class="fas fa-map-marker-alt" style="color: #9ca3af"></i>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="about.html">About Us</a>
+              <a href="courses.html">Courses</a>
+              <a href="#internships">Internships</a>
+              <a href="#training">Training</a>
+              <a href="#projects">Projects</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul class="footer-services">
+              <li>Corporate Training</li>
+              <li>Student Internships</li>
+              <li>Placement Assistance</li>
+              <li>Project Development</li>
+              <li>Certification Programs</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>Guru dev Nagar,Nagpur-440001,Maharashtra,India</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>+91 9373488196</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>info@iword.in</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          &copy; 2026 Iword Technology Pvt. Ltd. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+<!-- JS -->
+ <script src="assets/js/main.js"></script>
+<script src="assets/js/projects.js"></script>
+</body>
+</html>
